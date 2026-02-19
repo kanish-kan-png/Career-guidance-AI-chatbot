@@ -29,7 +29,7 @@ The chatbot uses natural language processing and a neural network to understand 
 
 ### Step 1: Clone the Repository
 bash
-git clone https://github.com/Arya920/Career-Guidance-AI-bot.git
+git clone https://github.com/kanish-kan-png/Career-guidance-AI-chatbot/edit/main/Career-Guidance-AI-bot-main/Career-Guidance-AI-bot-main/README.md
 cd Career-Guidance-AI-bot
 
 ### Step 2: Set Up Virtual Environment
